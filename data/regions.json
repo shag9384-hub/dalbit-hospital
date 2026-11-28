@@ -1,0 +1,1074 @@
+[
+ {
+  "name": "서울",
+  "fullName": "서울특별시",
+  "slug": "seoul",
+  "count": 21,
+  "dalbit": 21,
+  "vulnerable": 0,
+  "sigungu": [
+   {
+    "name": "강남구",
+    "slug": "gangnam-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "강동구",
+    "slug": "gangdong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "강서구",
+    "slug": "gangseo-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "광진구",
+    "slug": "gwangjin-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "구로구",
+    "slug": "guro-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "노원구",
+    "slug": "nowon-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "마포구",
+    "slug": "mapo-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "서초구",
+    "slug": "seocho-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "성동구",
+    "slug": "seongdong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "성북구",
+    "slug": "seongbuk-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "송파구",
+    "slug": "songpa-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "양천구",
+    "slug": "yangcheon-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "영등포구",
+    "slug": "yeongdeungpo-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "은평구",
+    "slug": "eunpyeong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "중구",
+    "slug": "jung-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "중랑구",
+    "slug": "jungrang-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "대한민국 수도권의 중심, 25개 자치구"
+ },
+ {
+  "name": "부산",
+  "fullName": "부산광역시",
+  "slug": "busan",
+  "count": 13,
+  "dalbit": 9,
+  "vulnerable": 4,
+  "sigungu": [
+   {
+    "name": "강서구",
+    "slug": "gangseo-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "금정구",
+    "slug": "geumjeong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "기장군",
+    "slug": "gijang-gun",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "남구",
+    "slug": "nam-gu",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "동구",
+    "slug": "dong-gu",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "동래구",
+    "slug": "dongrae-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "부산진구",
+    "slug": "busanjin-gu",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "북구",
+    "slug": "buk-gu",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "사하구",
+    "slug": "saha-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "수영구",
+    "slug": "suyeong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "영도구",
+    "slug": "yeongdo-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "해운대구",
+    "slug": "haeundae-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "해운대·서면 등 16개 구·군"
+ },
+ {
+  "name": "대구",
+  "fullName": "대구광역시",
+  "slug": "daegu",
+  "count": 7,
+  "dalbit": 6,
+  "vulnerable": 1,
+  "sigungu": [
+   {
+    "name": "남구",
+    "slug": "nam-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "달서구",
+    "slug": "dalseo-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "달성군",
+    "slug": "dalseong-gun",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "동구",
+    "slug": "dong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "북구",
+    "slug": "buk-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "수성구",
+    "slug": "suseong-gu",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   }
+  ],
+  "hint": "8개 구·군"
+ },
+ {
+  "name": "인천",
+  "fullName": "인천광역시",
+  "slug": "incheon",
+  "count": 10,
+  "dalbit": 8,
+  "vulnerable": 2,
+  "sigungu": [
+   {
+    "name": "검단구",
+    "slug": "geomdan-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "계양구",
+    "slug": "gyeyang-gu",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "미추홀구",
+    "slug": "michuhol-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "부평구",
+    "slug": "bupyeong-gu",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "서해구",
+    "slug": "seohae-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "연수구",
+    "slug": "yeonsu-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "영종구",
+    "slug": "yeongjong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "연수·남동·부평 등 10개 구·군"
+ },
+ {
+  "name": "대전",
+  "fullName": "대전광역시",
+  "slug": "daejeon",
+  "count": 8,
+  "dalbit": 8,
+  "vulnerable": 0,
+  "sigungu": [
+   {
+    "name": "대덕구",
+    "slug": "daedeok-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "동구",
+    "slug": "dong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "서구",
+    "slug": "seo-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "유성구",
+    "slug": "yuseong-gu",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   },
+   {
+    "name": "중구",
+    "slug": "jung-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "5개 자치구"
+ },
+ {
+  "name": "울산",
+  "fullName": "울산광역시",
+  "slug": "ulsan",
+  "count": 3,
+  "dalbit": 3,
+  "vulnerable": 0,
+  "sigungu": [
+   {
+    "name": "남구",
+    "slug": "nam-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "북구",
+    "slug": "buk-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "울주군",
+    "slug": "ulju-gun",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "4개 구·군"
+ },
+ {
+  "name": "세종",
+  "fullName": "세종특별자치시",
+  "slug": "sejong",
+  "count": 1,
+  "dalbit": 1,
+  "vulnerable": 0,
+  "sigungu": [
+   {
+    "name": "세종시",
+    "slug": "sejong-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "1개 특별자치시"
+ },
+ {
+  "name": "경기",
+  "fullName": "경기도",
+  "slug": "gyeonggi",
+  "count": 47,
+  "dalbit": 45,
+  "vulnerable": 2,
+  "sigungu": [
+   {
+    "name": "고양시 덕양구",
+    "slug": "goyang-si-deokyang-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "고양시 일산서구",
+    "slug": "goyang-si-ilsanseo-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "광명시",
+    "slug": "gwangmyeong-si",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "광주시",
+    "slug": "gwangju-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "구리시",
+    "slug": "guri-si",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "김포시",
+    "slug": "gimpo-si",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   },
+   {
+    "name": "남양주시",
+    "slug": "namyangju-si",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "부천시 소사구",
+    "slug": "bucheon-si-sosa-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "부천시 원미구",
+    "slug": "bucheon-si-wonmi-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "성남시 분당구",
+    "slug": "seongnam-si-bundang-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "수원시 권선구",
+    "slug": "suwon-si-gwonseon-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "수원시 영통구",
+    "slug": "suwon-si-yeongtong-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "수원시 장안구",
+    "slug": "suwon-si-jangan-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "수원시 팔달구",
+    "slug": "suwon-si-paldal-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "안산시 단원구",
+    "slug": "ansan-si-danwon-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "안성시",
+    "slug": "anseong-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "안양시 동안구",
+    "slug": "anyang-si-dongan-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "양주시",
+    "slug": "yangju-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "오산시",
+    "slug": "osan-si",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "용인시 기흥구",
+    "slug": "yongin-si-giheung-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "용인시 수지구",
+    "slug": "yongin-si-suji-gu",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "의왕시",
+    "slug": "uiwang-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "의정부시",
+    "slug": "uijeongbu-si",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   },
+   {
+    "name": "파주시",
+    "slug": "paju-si",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   },
+   {
+    "name": "평택시",
+    "slug": "pyeongtaek-si",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   },
+   {
+    "name": "포천시",
+    "slug": "pocheon-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "하남시",
+    "slug": "hanam-si",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "화성시 동탄구",
+    "slug": "hwaseong-si-dongtan-gu",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "수원·성남·고양 등 31개 시·군"
+ },
+ {
+  "name": "강원",
+  "fullName": "강원특별자치도",
+  "slug": "gangwon",
+  "count": 6,
+  "dalbit": 3,
+  "vulnerable": 3,
+  "sigungu": [
+   {
+    "name": "강릉시",
+    "slug": "gangreung-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "속초시",
+    "slug": "sokcho-si",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "영월군",
+    "slug": "yeongwol-gun",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "원주시",
+    "slug": "wonju-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "춘천시",
+    "slug": "chuncheon-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "태백시",
+    "slug": "taebaek-si",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   }
+  ],
+  "hint": "춘천·원주·강릉 등 18개 시·군"
+ },
+ {
+  "name": "충북",
+  "fullName": "충청북도",
+  "slug": "chungbuk",
+  "count": 6,
+  "dalbit": 5,
+  "vulnerable": 1,
+  "sigungu": [
+   {
+    "name": "진천군",
+    "slug": "jincheon-gun",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "청주시 상당구",
+    "slug": "cheongju-si-sangdang-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "청주시 청원구",
+    "slug": "cheongju-si-cheongwon-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "청주시 흥덕구",
+    "slug": "cheongju-si-heungdeok-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "충주시",
+    "slug": "chungju-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "청주·충주·제천 등 11개 시·군"
+ },
+ {
+  "name": "충남",
+  "fullName": "충청남도",
+  "slug": "chungnam",
+  "count": 6,
+  "dalbit": 6,
+  "vulnerable": 0,
+  "sigungu": [
+   {
+    "name": "공주시",
+    "slug": "gongju-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "서산시",
+    "slug": "seosan-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "아산시",
+    "slug": "asan-si",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "천안시 서북구",
+    "slug": "cheonan-si-seobuk-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "천안·아산·서산 등 15개 시·군"
+ },
+ {
+  "name": "전북",
+  "fullName": "전북특별자치도",
+  "slug": "jeonbuk",
+  "count": 8,
+  "dalbit": 8,
+  "vulnerable": 0,
+  "sigungu": [
+   {
+    "name": "군산시",
+    "slug": "gunsan-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "김제시",
+    "slug": "gimje-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "남원시",
+    "slug": "namwon-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "부안군",
+    "slug": "buan-gun",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "전주시 덕진구",
+    "slug": "jeonju-si-deokjin-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "전주시 완산구",
+    "slug": "jeonju-si-wansan-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "전주·익산·군산 등 14개 시·군"
+ },
+ {
+  "name": "경북",
+  "fullName": "경상북도",
+  "slug": "gyeongbuk",
+  "count": 8,
+  "dalbit": 6,
+  "vulnerable": 2,
+  "sigungu": [
+   {
+    "name": "경산시",
+    "slug": "gyeongsan-si",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "경주시",
+    "slug": "gyeongju-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "구미시",
+    "slug": "gumi-si",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   },
+   {
+    "name": "영천시",
+    "slug": "yeongcheon-si",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "포항시 남구",
+    "slug": "pohang-si-nam-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "포항시 북구",
+    "slug": "pohang-si-buk-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "포항·구미·경주 등 23개 시·군"
+ },
+ {
+  "name": "경남",
+  "fullName": "경상남도",
+  "slug": "gyeongnam",
+  "count": 14,
+  "dalbit": 12,
+  "vulnerable": 2,
+  "sigungu": [
+   {
+    "name": "거제시",
+    "slug": "geoje-si",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "거창군",
+    "slug": "geochang-gun",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "김해시",
+    "slug": "gimhae-si",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "남해군",
+    "slug": "namhae-gun",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "밀양시",
+    "slug": "milyang-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "사천시",
+    "slug": "sacheon-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "양산시",
+    "slug": "yangsan-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "진주시",
+    "slug": "jinju-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "창원시 마산회원구",
+    "slug": "changwon-si-masanhoewon-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "창원시 성산구",
+    "slug": "changwon-si-seongsan-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "통영시",
+    "slug": "tongyeong-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "함양군",
+    "slug": "hamyang-gun",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   }
+  ],
+  "hint": "창원·김해·양산 등 18개 시·군"
+ },
+ {
+  "name": "제주",
+  "fullName": "제주특별자치도",
+  "slug": "jeju",
+  "count": 4,
+  "dalbit": 4,
+  "vulnerable": 0,
+  "sigungu": [
+   {
+    "name": "서귀포시",
+    "slug": "seogwipo-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "제주시",
+    "slug": "jeju-si",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "제주·서귀포 2개 행정시"
+ },
+ {
+  "name": "광주전남",
+  "fullName": "전남광주통합특별시",
+  "slug": "gwangju-jeonnam",
+  "count": 13,
+  "dalbit": 12,
+  "vulnerable": 1,
+  "sigungu": [
+   {
+    "name": "광산구",
+    "slug": "gwangsan-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "광양시",
+    "slug": "gwangyang-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "나주시",
+    "slug": "naju-si",
+    "count": 1,
+    "dalbit": 0,
+    "vulnerable": 1
+   },
+   {
+    "name": "남구",
+    "slug": "nam-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "목포시",
+    "slug": "mokpo-si",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "북구",
+    "slug": "buk-gu",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   },
+   {
+    "name": "서구",
+    "slug": "seo-gu",
+    "count": 1,
+    "dalbit": 1,
+    "vulnerable": 0
+   },
+   {
+    "name": "순천시",
+    "slug": "suncheon-si",
+    "count": 3,
+    "dalbit": 3,
+    "vulnerable": 0
+   },
+   {
+    "name": "여수시",
+    "slug": "yeosu-si",
+    "count": 2,
+    "dalbit": 2,
+    "vulnerable": 0
+   }
+  ],
+  "hint": "광주 5개 자치구 + 전남 22개 시·군 (2026년 통합)"
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "source": "중앙응급의료센터 응급의료포털 E-Gen (e-gen.or.kr/moonlight)",
+ "sourceDate": "2026-11-28",
+ "updatedAt": "2026-11-28",
+ "total": 175,
+ "dalbit": 157,
+ "vulnerable": 18,
+ "sidoCount": 16,
+ "sigunguCount": 128,
+ "noCoords": 0
+}
