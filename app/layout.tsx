@@ -5,6 +5,23 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SITE } from "@/lib/site";
 
+// 구글 서치콘솔 소유확인: 기존 도메인과 새 도메인(dalbit.gonggongmap.com) 인증값을 모두 출력
+const GOOGLE_SITE_VERIFICATIONS = Array.from(
+  new Set(
+    [
+      "zEdS_O6yQFSd031DidXVmeI5XsRNAnKDbTNDHmqK_sE",
+      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+      "L9H3yyiSvBU74Wcs2WPfZPKk6NVMZ0nSxYdr_k-RsHE",
+    ].filter((value): value is string => Boolean(value && value.trim()))
+  )
+);
+
+// 네이버 서치어드바이저 소유확인: 기존 도메인과 새 도메인 인증값을 모두 출력
+const NAVER_SITE_VERIFICATIONS = [
+  "46eb56de6e442759da5c7223ee56f103de27674a",
+  "38391ffd8a020b5207f2906679b98e48710ad3d2",
+];
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
@@ -39,11 +56,9 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
   verification: {
-    google:
-      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
-      "zEdS_O6yQFSd031DidXVmeI5XsRNAnKDbTNDHmqK_sE",
+    google: GOOGLE_SITE_VERIFICATIONS,
     other: {
-      "naver-site-verification": "46eb56de6e442759da5c7223ee56f103de27674a",
+      "naver-site-verification": NAVER_SITE_VERIFICATIONS,
       ...(SITE.adsenseId ? { "google-adsense-account": SITE.adsenseId } : {}),
     },
   },
