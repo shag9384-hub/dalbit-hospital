@@ -4,7 +4,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 
 export const metadata: Metadata = {
   title: "개인정보처리방침",
-  description: "달빛지도의 개인정보처리방침입니다. 회원가입 없이 이용할 수 있으며, 쿠키와 광고에 관한 안내를 포함합니다.",
+  description: "달빛찾기의 개인정보처리방침입니다. 회원가입 없이 이용할 수 있으며, 쿠키와 광고에 관한 안내를 포함합니다.",
   alternates: { canonical: "/privacy" },
   robots: { index: true, follow: true },
 };

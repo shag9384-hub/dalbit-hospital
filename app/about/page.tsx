@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 export const metadata: Metadata = {
   title: "서비스 소개 — 공공데이터로 만든 야간·휴일 소아 진료 안내",
   description:
-    "달빛지도는 중앙응급의료센터 응급의료포털 E-Gen의 공개 자료를 정리해 전국 달빛어린이병원의 위치·진료시간·전화번호를 한곳에서 보여 주는 정보 서비스입니다.",
+    "달빛찾기는 중앙응급의료센터 응급의료포털 E-Gen의 공개 자료를 정리해 전국 달빛어린이병원의 위치·진료시간·전화번호를 한곳에서 보여 주는 정보 서비스입니다.",
   alternates: { canonical: "/about" },
 };
 
