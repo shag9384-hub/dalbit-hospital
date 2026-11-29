@@ -3,7 +3,7 @@ export const SITE = {
   title: "달빛찾기 — 전국 달빛어린이병원 야간·휴일 소아과 찾기",
   description:
     "전국 달빛어린이병원 175곳을 한눈에. 지금 진료 중인 야간·휴일 소아과를 시·도·시·군·구별로 찾고, 진료시간과 전화번호, 지도 길찾기를 바로 확인하세요.",
-  url: process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://dalbit-hospital.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://dalbit.gonggongmap.com",
   adsenseId: process.env.NEXT_PUBLIC_ADSENSE_ID || "",
   repo: "https://github.com/shag9384-hub/dalbit-hospital",
   issues: "https://github.com/shag9384-hub/dalbit-hospital/issues",

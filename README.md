@@ -57,15 +57,15 @@ npm run start
 
 | 이름 | 설명 |
 | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | canonical·sitemap에 쓰는 사이트 주소 (기본 `https://dalbit-hospital.vercel.app`) |
-| `NEXT_PUBLIC_ADSENSE_ID` | 애드센스 게시자 ID(`ca-pub-…`). 없으면 광고 슬롯이 렌더링되지 않습니다. |
+| `NEXT_PUBLIC_SITE_URL` | canonical·sitemap에 쓰는 사이트 주소 (기본 `https://dalbit.gonggongmap.com`) |
+| `NEXT_PUBLIC_ADSENSE_ID` | 애드센스 게시자 ID(`ca-pub-…`). 넣으면 광고 슬롯·광고 스크립트·`ads.txt`가 자동으로 채워집니다. |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | 구글 서치콘솔 소유 확인 코드 |
 
 ## 배포
 
 Vercel에서 이 저장소를 Import 하면 빌드 설정 없이 배포됩니다.
-개인 도메인을 연결한 뒤 `NEXT_PUBLIC_SITE_URL`을 그 주소로 바꾸고 다시 배포하세요
-(canonical·sitemap·robots가 함께 바뀝니다).
+기본 주소는 `https://dalbit.gonggongmap.com`이며, Vercel 프로젝트의 Domains에 이 도메인을 추가하고 DNS를 연결하면 그대로 동작합니다.
+주소가 바뀌면 `NEXT_PUBLIC_SITE_URL`로 덮어쓴 뒤 다시 배포하세요 (canonical·sitemap·robots가 함께 바뀝니다).
 
 ## 데이터 출처와 한계
 

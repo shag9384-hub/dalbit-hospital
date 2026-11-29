@@ -44,6 +44,7 @@ export const metadata: Metadata = {
       "zEdS_O6yQFSd031DidXVmeI5XsRNAnKDbTNDHmqK_sE",
     other: {
       "naver-site-verification": "46eb56de6e442759da5c7223ee56f103de27674a",
+      ...(SITE.adsenseId ? { "google-adsense-account": SITE.adsenseId } : {}),
     },
   },
 };
