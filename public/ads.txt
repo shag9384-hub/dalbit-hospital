@@ -1,8 +1,2 @@
-# ads.txt — Google AdSense
-#
-# 애드센스 승인 후, 아래 두 줄의 주석을 풀고 pub-XXXXXXXXXXXXXXXX 을 실제 게시자 ID로 바꾸세요.
-# (NEXT_PUBLIC_ADSENSE_ID 와 같은 값: ca-pub-1234567890123456 → pub-1234567890123456)
-#
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-#
-# 승인 전에는 주석 상태로 두어 잘못된 게시자 ID가 노출되지 않게 합니다.
+# ads.txt — Google AdSense (dalbit.gonggongmap.com)
+google.com, pub-6276301031742679, DIRECT, f08c47fec0942fa0
