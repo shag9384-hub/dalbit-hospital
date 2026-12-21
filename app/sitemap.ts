@@ -1,4 +1,6 @@
 import type { MetadataRoute } from "next";
+
+export const dynamic = "force-static";
 import { hospitals, meta, regions } from "@/lib/data";
 import { SITE } from "@/lib/site";
 
